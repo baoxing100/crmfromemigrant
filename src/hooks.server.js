@@ -52,7 +52,7 @@ export async function handle({ event, resolve }) {
         event.cookies.delete('org_name', { path: '/' });
         // Redirect to the organization selection page.
         // The user is still authenticated.
-        throw redirect(307, '/(no-layout)/org');
+        throw redirect(307, '/org');
       }
 	  }
 	}
