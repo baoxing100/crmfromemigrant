@@ -2,13 +2,13 @@
 > awcrm@0.0.1 api:start
 > node server.js
 
-[dotenv@17.2.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.2.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
 [INFO] AWCRM API server running on port 3001
 [INFO] Swagger documentation available at http://localhost:3001/api-docs
 
 === HTTP REQUEST LOG ===
 GET /health - 200 - 5ms
-RESPONSE BODY: "{\"status\":\"OK\",\"timestamp\":\"2025-09-01T14:28:52.560Z\"}"
+RESPONSE BODY: "{\"status\":\"OK\",\"timestamp\":\"2025-09-01T15:11:05.969Z\"}"
 FULL LOG DATA: {
   "method": "GET",
   "url": "/health",
@@ -16,7 +16,37 @@ FULL LOG DATA: {
   "duration": "5ms",
   "userAgent": "curl/7.88.1",
   "ip": "::ffff:127.0.0.1",
-  "timestamp": "2025-09-01T14:28:52.564Z"
+  "timestamp": "2025-09-01T15:11:05.973Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+GET /health - 200 - 2ms
+RESPONSE BODY: "{\"status\":\"OK\",\"timestamp\":\"2025-09-01T15:18:58.034Z\"}"
+FULL LOG DATA: {
+  "method": "GET",
+  "url": "/health",
+  "statusCode": 200,
+  "duration": "2ms",
+  "userAgent": "curl/7.88.1",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:18:58.035Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+GET /health - 200 - 0ms
+RESPONSE BODY: "{\"status\":\"OK\",\"timestamp\":\"2025-09-01T15:19:59.016Z\"}"
+FULL LOG DATA: {
+  "method": "GET",
+  "url": "/health",
+  "statusCode": 200,
+  "duration": "0ms",
+  "userAgent": "python-requests/2.32.5",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:19:59.016Z"
 }
 === END LOG ===
 
@@ -28,9 +58,9 @@ FULL LOG DATA: {
   "url": "/",
   "statusCode": 301,
   "duration": "2ms",
-  "userAgent": "curl/7.88.1",
+  "userAgent": "python-requests/2.32.5",
   "ip": "::ffff:127.0.0.1",
-  "timestamp": "2025-09-01T14:29:34.186Z"
+  "timestamp": "2025-09-01T15:19:59.020Z"
 }
 === END LOG ===
 
@@ -43,66 +73,171 @@ FULL LOG DATA: {
   "url": "/",
   "statusCode": 200,
   "duration": "2ms",
-  "userAgent": "curl/7.88.1",
+  "userAgent": "python-requests/2.32.5",
   "ip": "::ffff:127.0.0.1",
-  "timestamp": "2025-09-01T14:29:39.487Z"
+  "timestamp": "2025-09-01T15:19:59.024Z"
 }
 === END LOG ===
 
 
 === HTTP REQUEST LOG ===
-HEAD / - 404 - 3ms
+POST /auth/login - 404 - 1ms
 FULL LOG DATA: {
-  "method": "HEAD",
-  "url": "/",
-  "statusCode": 404,
-  "duration": "3ms",
-  "userAgent": "curl/7.88.1",
-  "ip": "::ffff:127.0.0.1",
-  "timestamp": "2025-09-01T14:39:10.654Z"
-}
-=== END LOG ===
-
-
-=== HTTP REQUEST LOG ===
-GET /api/health - 404 - 2ms
-FULL LOG DATA: {
-  "method": "GET",
-  "url": "/api/health",
-  "statusCode": 404,
-  "duration": "2ms",
-  "userAgent": "curl/7.88.1",
-  "ip": "::ffff:127.0.0.1",
-  "timestamp": "2025-09-01T14:39:20.232Z"
-}
-=== END LOG ===
-
-
-=== HTTP REQUEST LOG ===
-GET / - 404 - 1ms
-FULL LOG DATA: {
-  "method": "GET",
-  "url": "/",
+  "method": "POST",
+  "url": "/auth/login",
   "statusCode": 404,
   "duration": "1ms",
-  "userAgent": "curl/7.88.1",
+  "userAgent": "python-requests/2.32.5",
   "ip": "::ffff:127.0.0.1",
-  "timestamp": "2025-09-01T14:39:25.368Z"
+  "timestamp": "2025-09-01T15:19:59.046Z"
 }
 === END LOG ===
 
 
 === HTTP REQUEST LOG ===
-GET /health - 200 - 1ms
-RESPONSE BODY: "{\"status\":\"OK\",\"timestamp\":\"2025-09-01T14:39:34.130Z\"}"
+POST /auth/register - 404 - 1ms
+FULL LOG DATA: {
+  "method": "POST",
+  "url": "/auth/register",
+  "statusCode": 404,
+  "duration": "1ms",
+  "userAgent": "python-requests/2.32.5",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:19:59.050Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+POST /logout - 401 - 1ms
+RESPONSE BODY: "{\"error\":\"Access denied. No token provided.\"}"
+FULL LOG DATA: {
+  "method": "POST",
+  "url": "/logout",
+  "statusCode": 401,
+  "duration": "1ms",
+  "userAgent": "python-requests/2.32.5",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:19:59.053Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+POST /auth/refresh - 404 - 0ms
+FULL LOG DATA: {
+  "method": "POST",
+  "url": "/auth/refresh",
+  "statusCode": 404,
+  "duration": "0ms",
+  "userAgent": "python-requests/2.32.5",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:19:59.056Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+GET / - 401 - 1ms
+RESPONSE BODY: "{\"error\":\"Access denied. No token provided.\"}"
 FULL LOG DATA: {
   "method": "GET",
-  "url": "/health",
-  "statusCode": 200,
+  "url": "/",
+  "statusCode": 401,
   "duration": "1ms",
-  "userAgent": "curl/7.88.1",
+  "userAgent": "python-requests/2.32.5",
   "ip": "::ffff:127.0.0.1",
-  "timestamp": "2025-09-01T14:39:34.131Z"
+  "timestamp": "2025-09-01T15:19:59.059Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+GET / - 401 - 1ms
+RESPONSE BODY: "{\"error\":\"Access denied. No token provided.\"}"
+FULL LOG DATA: {
+  "method": "GET",
+  "url": "/",
+  "statusCode": 401,
+  "duration": "1ms",
+  "userAgent": "python-requests/2.32.5",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:19:59.061Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+GET / - 401 - 1ms
+RESPONSE BODY: "{\"error\":\"Access denied. No token provided.\"}"
+FULL LOG DATA: {
+  "method": "GET",
+  "url": "/",
+  "statusCode": 401,
+  "duration": "1ms",
+  "userAgent": "python-requests/2.32.5",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:19:59.063Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+GET / - 401 - 0ms
+RESPONSE BODY: "{\"error\":\"Access denied. No token provided.\"}"
+FULL LOG DATA: {
+  "method": "GET",
+  "url": "/",
+  "statusCode": 401,
+  "duration": "0ms",
+  "userAgent": "python-requests/2.32.5",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:19:59.065Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+GET / - 401 - 1ms
+RESPONSE BODY: "{\"error\":\"Access denied. No token provided.\"}"
+FULL LOG DATA: {
+  "method": "GET",
+  "url": "/",
+  "statusCode": 401,
+  "duration": "1ms",
+  "userAgent": "python-requests/2.32.5",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:19:59.111Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+GET / - 401 - 1ms
+RESPONSE BODY: "{\"error\":\"Access denied. No token provided.\"}"
+FULL LOG DATA: {
+  "method": "GET",
+  "url": "/",
+  "statusCode": 401,
+  "duration": "1ms",
+  "userAgent": "python-requests/2.32.5",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:19:59.114Z"
+}
+=== END LOG ===
+
+
+=== HTTP REQUEST LOG ===
+GET / - 401 - 1ms
+RESPONSE BODY: "{\"error\":\"Access denied. No token provided.\"}"
+FULL LOG DATA: {
+  "method": "GET",
+  "url": "/",
+  "statusCode": 401,
+  "duration": "1ms",
+  "userAgent": "python-requests/2.32.5",
+  "ip": "::ffff:127.0.0.1",
+  "timestamp": "2025-09-01T15:19:59.116Z"
 }
 === END LOG ===
 

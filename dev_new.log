@@ -1,0 +1,21 @@
+
+> awcrm@0.0.1 dev
+> vite dev
+
+
+  VITE v7.1.4  ready in 3494 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+
+[1;31m[404] POST /login[0m
+3:24:44 PM [vite] (client) page reload .svelte-kit/generated/client/nodes/0.js
+3:24:44 PM [vite] (client) page reload .svelte-kit/generated/client/nodes/1.js
+3:24:44 PM [vite] (client) page reload .svelte-kit/generated/client/nodes/48.js
+3:24:44 PM [vite] (client) page reload .svelte-kit/generated/client/nodes/50.js
+3:24:44 PM [vite] (client) page reload .svelte-kit/generated/client/app.js
+3:24:44 PM [vite] (client) page reload .svelte-kit/generated/client/matchers.js
+3:24:44 PM [vite] (ssr) page reload .svelte-kit/generated/server/internal.js
+3:24:44 PM [vite] (client) page reload .svelte-kit/generated/root.js
+3:24:44 PM [vite] (ssr) page reload .svelte-kit/generated/root.js
+3:24:44 PM [vite] (ssr) page reload .svelte-kit/generated/root.svelte

@@ -1,0 +1,14 @@
+
+> awcrm@0.0.1 dev
+> vite dev
+
+
+  VITE v7.1.4  ready in 3580 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+
+[1;31m[404] POST /login[0m
+
+[1;31m[404] POST /test[0m
+3:30:36 PM [vite] (ssr) page reload cookies.txt
