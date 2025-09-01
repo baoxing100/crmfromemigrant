@@ -67,7 +67,7 @@ export async function handle({ event, resolve }) {
 	  // For /app routes, also ensure an organization is selected
 	  if (!event.locals.org) {
 	    // If user is authenticated but no org is selected, redirect to org selection page
-	    throw redirect(307, '/(no-layout)/org');
+	    throw redirect(307, '/org');
 	  }
 	  
 	  // We already verified above that if org exists in locals, the user is part of it
